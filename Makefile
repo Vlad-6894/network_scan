@@ -1,2 +1,2 @@
 start-unit-tests:
-	@go test -v ./..
+	@go test -v ./...
